@@ -18,28 +18,113 @@
   </head>
   <body>
     <header class="max-w-[1250px] mx-auto">
-      <div class="banner border border-red-800 min-w-md flex">
-        <div class="banner-left border">
-          <h1 class="manrope_font text-[4.8rem] font-bold">
+      <!-- banner  -->
+      <div class="border border-red-800 min-w-md md:flex">
+        <!-- banner-left -->
+        <div class="border">
+          <h1 class="manrope_font md:text-[4.8rem] text-[3rem] font-bold">
             It's good <br />
             tea time at The <br />Tea House
           </h1>
-          <p class="manrope_font text-[1.2rem] font-medium">
+          <p class="manrope_font md:text-[1.2rem] font-medium my-7">
             Tea and Botanical Solutions Supplier Give Optimum Satisfaction To
             Your Taste Buds.
           </p>
-          <button class="text-[1.2rem] font-medium text-center">
+          <button
+            class="text-[1.2rem] font-medium text-center bg-gradient-to-r from-[#ff8938] to-[#ff0000] p-4 rounded-lg"
+          >
             Explore More
+            <i class="fa-solid fa-arrow-right -rotate-45"></i>
           </button>
         </div>
 
-        <div class="banner-right">
-          <img src="images/banner.png" alt="" />
+        <!-- banner-right -->
+        <div
+          class="relative top-[100px] max-sm:flex flex-col items-center justify-center"
+        >
+          <img src="images/banner.png" alt="" class="relative md:top-[100px]" />
+          <div
+            class="border-2 border-red-700 w-[255px] h-[100px] flex items-center md:absolute md:left-[50px] bg-white shadow-md rounded-lg"
+          >
+            <div><i class="fa-solid fa-star text-[2rem]"></i></div>
+            <div>
+              <h2 class="text-[1.2rem] font-bold manrope_font">5.00</h2>
+              <p>Trust Pilot Ratings</p>
+            </div>
+          </div>
         </div>
       </div>
     </header>
 
- 
+    <main>
 
+      <!-- feature section -->
+      <section class=" border max-w-[1250px] my-[111px]  md:my-[50px] mx-auto">
+        <!-- feature text -->
+        <div class="manrope_font text-center">
+          <h1 class="text-5xl">Our Featured Products</h1>
+          <p class="my-[40px]">
+            There are many variations of passages of Lorem Ipsum available,
+            but the majority have suffered alteration in some form, by injected
+            humour, or randomised words which don't look even slightly
+            believable.
+          </p>
+        </div>
+        <!-- feature text end -->
+
+        <!-- feature card container -->
+         <div class="grid md:grid-cols-4 justify-items-center max-md:gap-6">
+
+          <!-- card1 -->
+          <div class= " border manrope_font w-[267px] h-[391px]  flex flex-col items-center justify-evenly bg-[#F9F9F9] rounded-md">
+
+            <img src="images/tea-1.png" alt="" class="w-[135px] h-[212px]">
+            <div class="text-center">
+            <h2 class="text-[1.2rem] font-bold">Milk Tea</h2>
+            <p>Creamer Could be replaced by fresh milk</p>
+            </div>
+
+          </div>
+          <!-- card2 -->
+          <div class= " border manrope_font w-[267px] h-[391px]  flex flex-col items-center justify-evenly bg-[#F9F9F9] rounded-md">
+
+            <img src="images/tea-2.png" alt="" class="w-[135px] h-[212px]">
+            <div class="text-center">
+            <h2 class="text-[1.2rem] font-bold">Black Tea</h2>
+            <p>Creamer Could be replaced by fresh milk</p>
+            </div>
+
+          </div>
+          <!-- card3 -->
+          <div class= " border manrope_font w-[267px] h-[391px]  flex flex-col items-center justify-evenly bg-[#F9F9F9] rounded-md">
+
+            <img src="images/tea-3.png" alt="" class="w-[135px] h-[212px]">
+            <div class="text-center">
+            <h2 class="text-[1.2rem] font-bold">Lemon Tea</h2>
+            <p>Creamer Could be replaced by fresh milk</p>
+            </div>
+
+          </div>
+          <!-- card4 -->
+          <div class= " border manrope_font w-[267px] h-[391px]  flex flex-col items-center justify-evenly bg-[#F9F9F9] rounded-md">
+
+            <img src="images/tea-4.png" alt="" class="w-[135px] h-[212px]">
+            <div class="text-center">
+            <h2 class="text-[1.2rem] font-bold">Green Tea</h2>
+            <p>Creamer Could be replaced by fresh milk</p>
+            </div>
+
+          </div>
+
+
+
+
+
+         </div>
+
+
+
+      </section>
+    </main>
   </body>
 </html>
